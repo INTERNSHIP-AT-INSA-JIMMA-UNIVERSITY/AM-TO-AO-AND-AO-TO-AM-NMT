@@ -1,0 +1,32 @@
+AMHARIC-AFAAN OROMO DOMAIN ANALYSIS
+=======================================================
+
+Total annotation rows: 236,425
+Rows with valid domain labels: 236,425
+
+DOMAIN DISTRIBUTION
+-------------------------------------------------------
+General: 199,968 (84.58%)
+Agriculture: 2,393 (1.01%)
+Health: 3,280 (1.39%)
+Education: 5,446 (2.30%)
+Religion: 6,342 (2.68%)
+Business & Economy: 4,066 (1.72%)
+Government & Public Services: 5,419 (2.29%)
+Culture & Environment: 9,511 (4.02%)
+
+CLASSIFICATION REVIEW STATUS
+-------------------------------------------------------
+Auto candidates: 9,337
+Needs review: 227,088
+Reviewed: 0
+Rows with no keyword evidence: 199,968
+
+IMPORTANT LIMITATION
+-------------------------------------------------------
+This report uses a bilingual keyword-based heuristic classifier.
+The evidence score is not a calibrated probability.
+Auto candidates are not guaranteed to be semantically correct.
+Rows marked needs_review require human verification.
+Rows without domain-specific evidence are provisionally assigned
+to General and marked needs_review.

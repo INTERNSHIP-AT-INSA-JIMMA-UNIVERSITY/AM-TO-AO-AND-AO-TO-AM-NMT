@@ -1,0 +1,85 @@
+{
+  "project": "Amharic-Afaan Oromo Bidirectional NMT",
+  "input_file": "D:\\INSA_JU_INTERNSHIPH_PROJECT\\AM-OR-BIDIRECTIONAL\\data\\raw\\amharic_afaan_oromo_combined_238442.csv",
+  "configuration": {
+    "random_state": 42,
+    "train_ratio_target": 0.8,
+    "validation_ratio_target": 0.1,
+    "test_ratio_target": 0.1,
+    "normalization": "NFKC and whitespace only",
+    "remove_exact_duplicate_pairs": true,
+    "remove_repeated_individual_sentences": false,
+    "quality_flags_are_automatic_removal": false,
+    "split_method": "GroupShuffleSplit",
+    "domain_labels": [
+      "General",
+      "Agriculture",
+      "Health",
+      "Education",
+      "Religion",
+      "Business & Economy",
+      "Government & Public Services",
+      "Culture & Environment"
+    ],
+    "unclassified_domain_policy": "No automatic semantic domain assignment; unlabeled pairs remain Unclassified."
+  },
+  "statistics": {
+    "raw_rows": 238442,
+    "removed_missing": 0,
+    "removed_duplicate_pairs": 2017,
+    "cleaned_rows": 236425,
+    "review_rows": 0,
+    "connected_components": 224440,
+    "largest_component": 23,
+    "train_rows": 189074,
+    "valid_rows": 23664,
+    "test_rows": 23687
+  },
+  "dataset_summary": {
+    "rows": 236425,
+    "unique_amharic": 228983,
+    "unique_oromo": 231873,
+    "average_amharic_characters": 32.52,
+    "average_oromo_characters": 57.55,
+    "average_amharic_words": 6.51,
+    "average_oromo_words": 7.82,
+    "domain_distribution": {
+      "Unclassified": 236425
+    }
+  },
+  "split_sizes": {
+    "train": 189074,
+    "validation": 23664,
+    "test": 23687
+  },
+  "split_domain_distribution": {
+    "train": {
+      "Unclassified": 189074
+    },
+    "validation": {
+      "Unclassified": 23664
+    },
+    "test": {
+      "Unclassified": 23687
+    }
+  },
+  "leakage_check": {
+    "train_valid_amharic_overlap": 0,
+    "train_test_amharic_overlap": 0,
+    "valid_test_amharic_overlap": 0,
+    "train_valid_oromo_overlap": 0,
+    "train_test_oromo_overlap": 0,
+    "valid_test_oromo_overlap": 0
+  },
+  "largest_component_warning": false,
+  "output_files": {
+    "cleaned": "D:\\INSA_JU_INTERNSHIPH_PROJECT\\AM-OR-BIDIRECTIONAL\\data\\processed\\am_or_cleaned.csv",
+    "domain_annotation_template": "D:\\INSA_JU_INTERNSHIPH_PROJECT\\AM-OR-BIDIRECTIONAL\\data\\processed\\domain_annotation_template.csv",
+    "train": "D:\\INSA_JU_INTERNSHIPH_PROJECT\\AM-OR-BIDIRECTIONAL\\data\\splits\\train.csv",
+    "validation": "D:\\INSA_JU_INTERNSHIPH_PROJECT\\AM-OR-BIDIRECTIONAL\\data\\splits\\valid.csv",
+    "test": "D:\\INSA_JU_INTERNSHIPH_PROJECT\\AM-OR-BIDIRECTIONAL\\data\\splits\\test.csv",
+    "removed_missing": "D:\\INSA_JU_INTERNSHIPH_PROJECT\\AM-OR-BIDIRECTIONAL\\data\\removed\\removed_missing.csv",
+    "removed_duplicates": "D:\\INSA_JU_INTERNSHIPH_PROJECT\\AM-OR-BIDIRECTIONAL\\data\\removed\\removed_exact_duplicate_pairs.csv",
+    "quality_review": "D:\\INSA_JU_INTERNSHIPH_PROJECT\\AM-OR-BIDIRECTIONAL\\data\\reports\\preprocessing\\quality_review.csv"
+  }
+}

@@ -1,0 +1,179 @@
+{
+    "project": "Amharic-Afaan Oromo Bidirectional Translation",
+    "analysis": "Domain distribution across existing dataset splits",
+    "total_pairs": 236425,
+    "split_sizes": [
+        {
+            "Split": "Train",
+            "Sentence_Pairs": 189074,
+            "Percentage": 79.97208417045574
+        },
+        {
+            "Split": "Validation",
+            "Sentence_Pairs": 23664,
+            "Percentage": 10.009093792957598
+        },
+        {
+            "Split": "Test",
+            "Sentence_Pairs": 23687,
+            "Percentage": 10.018822036586656
+        }
+    ],
+    "chi_square": {
+        "chi_square": 19.920988453823625,
+        "p_value": 0.1326522223725299,
+        "degrees_of_freedom": 14,
+        "cramers_v": 0.00649073300962769,
+        "minimum_expected_frequency": 239.5176144654753
+    },
+    "chi_square_contingency_table": {
+        "Agriculture": {
+            "Test": 236,
+            "Train": 1921,
+            "Validation": 236
+        },
+        "Business & Economy": {
+            "Test": 387,
+            "Train": 3273,
+            "Validation": 406
+        },
+        "Culture & Environment": {
+            "Test": 973,
+            "Train": 7511,
+            "Validation": 1027
+        },
+        "Education": {
+            "Test": 585,
+            "Train": 4323,
+            "Validation": 538
+        },
+        "General": {
+            "Test": 19958,
+            "Train": 160028,
+            "Validation": 19982
+        },
+        "Government & Public Services": {
+            "Test": 545,
+            "Train": 4311,
+            "Validation": 563
+        },
+        "Health": {
+            "Test": 346,
+            "Train": 2603,
+            "Validation": 331
+        },
+        "Religion": {
+            "Test": 657,
+            "Train": 5104,
+            "Validation": 581
+        }
+    },
+    "jensen_shannon_distances": {
+        "Train": {
+            "Train": 0.0,
+            "Validation": 0.010508171319759832,
+            "Test": 0.007779234012902809
+        },
+        "Validation": {
+            "Train": 0.010508171319759832,
+            "Validation": 0.0,
+            "Test": 0.011824287446745496
+        },
+        "Test": {
+            "Train": 0.007779234012902809,
+            "Validation": 0.011824287446745496,
+            "Test": 0.0
+        }
+    },
+    "domain_distribution": {
+        "Train_count": {
+            "General": 160028,
+            "Agriculture": 1921,
+            "Health": 2603,
+            "Education": 4323,
+            "Religion": 5104,
+            "Business & Economy": 3273,
+            "Government & Public Services": 4311,
+            "Culture & Environment": 7511
+        },
+        "Train_percentage": {
+            "General": 84.63776087669378,
+            "Agriculture": 1.0160043157705447,
+            "Health": 1.376709648074299,
+            "Education": 2.2864063805705706,
+            "Religion": 2.6994721643377724,
+            "Business & Economy": 1.731068258988544,
+            "Government & Public Services": 2.2800596591810613,
+            "Culture & Environment": 3.9725186963834265
+        },
+        "Validation_count": {
+            "General": 19982,
+            "Agriculture": 236,
+            "Health": 331,
+            "Education": 538,
+            "Religion": 581,
+            "Business & Economy": 406,
+            "Government & Public Services": 563,
+            "Culture & Environment": 1027
+        },
+        "Validation_percentage": {
+            "General": 84.44050033806626,
+            "Agriculture": 0.9972954699121027,
+            "Health": 1.3987491548343476,
+            "Education": 2.2734956051386073,
+            "Religion": 2.455206220419202,
+            "Business & Economy": 1.715686274509804,
+            "Government & Public Services": 2.3791413116970928,
+            "Culture & Environment": 4.339925625422582
+        },
+        "Test_count": {
+            "General": 19958,
+            "Agriculture": 236,
+            "Health": 346,
+            "Education": 585,
+            "Religion": 657,
+            "Business & Economy": 387,
+            "Government & Public Services": 545,
+            "Culture & Environment": 973
+        },
+        "Test_percentage": {
+            "General": 84.25718748680711,
+            "Agriculture": 0.9963270992527546,
+            "Health": 1.4607168489044624,
+            "Education": 2.469709123147718,
+            "Religion": 2.7736733229197448,
+            "Business & Economy": 1.6338075737746445,
+            "Government & Public Services": 2.3008401232743703,
+            "Culture & Environment": 4.107738421919197
+        }
+    },
+    "annotation_review_summary": {
+        "total_rows": 236425,
+        "valid_domain_rows": 236425,
+        "domain_counts": {
+            "General": 199968,
+            "Agriculture": 2393,
+            "Health": 3280,
+            "Education": 5446,
+            "Religion": 6342,
+            "Business & Economy": 4066,
+            "Government & Public Services": 5419,
+            "Culture & Environment": 9511
+        },
+        "review_status_counts": {
+            "needs_review": 227088,
+            "auto_candidate": 9337
+        },
+        "domain_source_counts": {
+            "bilingual_keyword_v1": 236425
+        },
+        "rows_without_keyword_evidence": 0
+    },
+    "interpretation_notes": [
+        "Chi-square tests whether domain distribution is independent of split membership.",
+        "Cramer's V describes the strength of association; it does not measure classification accuracy.",
+        "Jensen-Shannon distance measures differences between split domain distributions.",
+        "Balanced distributions do not prove that the domain labels are semantically correct.",
+        "The domain labels originate from a keyword-based heuristic and require appropriate review."
+    ]
+}

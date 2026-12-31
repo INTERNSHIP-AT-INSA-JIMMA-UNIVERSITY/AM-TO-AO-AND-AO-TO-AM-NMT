@@ -1,0 +1,7 @@
+﻿split,language_column,sentences,mean_tokens,median_tokens,p95_tokens,p99_tokens,maximum_tokens,source_content_limit,over_source_limit,over_source_percentage,target_content_limit,over_target_limit,over_target_percentage
+train,amharic,189074,11.960613304843607,8.0,33.0,51.0,216,253,0,0.0,254,0,0.0
+train,oromo,189074,13.044046246443191,9.0,34.0,52.0,238,253,0,0.0,254,0,0.0
+valid,amharic,23664,12.045934753211629,8.0,34.0,50.0,211,253,0,0.0,254,0,0.0
+valid,oromo,23664,13.112491548343476,9.0,35.0,51.36999999999898,162,253,0,0.0,254,0,0.0
+test,amharic,23687,12.100983661924262,8.0,33.0,52.0,181,253,0,0.0,254,0,0.0
+test,oromo,23687,13.178156794866382,9.0,35.0,53.0,167,253,0,0.0,254,0,0.0

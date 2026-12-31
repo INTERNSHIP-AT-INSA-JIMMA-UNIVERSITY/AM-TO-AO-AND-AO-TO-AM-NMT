@@ -1,0 +1,15 @@
+{
+  "epoch": 30,
+  "learning_rate": 5e-05,
+  "train_loss": 2.262461361653256,
+  "train_perplexity": 9.606705667410733,
+  "valid_loss": 2.9019947005555595,
+  "valid_perplexity": 18.210433527280575,
+  "am_to_om_bleu": 31.555156413427422,
+  "am_to_om_chrf": 60.89041096657299,
+  "am_to_om_examples": 997,
+  "om_to_am_bleu": 22.544670724516166,
+  "om_to_am_chrf": 43.44310256462167,
+  "om_to_am_examples": 1003,
+  "minutes": 18.0
+}

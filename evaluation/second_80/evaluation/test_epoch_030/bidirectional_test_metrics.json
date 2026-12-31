@@ -1,0 +1,31 @@
+{
+    "evaluation_date": "2026-12-30T12:11:38+00:00",
+    "evaluation_complete": true,
+    "evaluated_batches": 2961,
+    "available_test_batches": 2961,
+    "evaluated_examples": 47374,
+    "overall": {
+        "examples": 47374,
+        "loss": 1.786198995925126,
+        "perplexity": 5.966729745087699,
+        "evaluated_tokens": 646161
+    },
+    "per_direction": {
+        "am_to_om": {
+            "examples": 23687,
+            "bleu": 29.209674485463538,
+            "chrf": 59.49901889395734,
+            "loss": 1.7505119628770112,
+            "perplexity": 5.75754957323442,
+            "evaluated_tokens": 335838
+        },
+        "om_to_am": {
+            "examples": 23687,
+            "bleu": 22.852265556758503,
+            "chrf": 44.2711964916001,
+            "loss": 1.8248202454529932,
+            "perplexity": 6.201680138701443,
+            "evaluated_tokens": 310323
+        }
+    }
+}

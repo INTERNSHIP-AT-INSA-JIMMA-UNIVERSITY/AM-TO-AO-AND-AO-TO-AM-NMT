@@ -1,0 +1,98 @@
+===========================================================================
+BIDIRECTIONAL AMHARIC-AFAAN OROMO EDA REPORT
+===========================================================================
+
+Generated: 2026-12-29 23:33:15
+Total parallel pairs: 236,425
+Number of domains: 8
+
+DATA QUALITY
+--------------------------------------------------
+Total Rows: 236,425
+Missing Amharic: 0
+Missing Oromo: 0
+Missing Domain: 0
+Empty Amharic: 0
+Empty Oromo: 0
+Invalid Domain: 0
+Unique Domains: 8
+
+AMHARIC STATISTICS
+--------------------------------------------------
+Average characters: 32.52
+Median characters: 23.00
+Average words: 6.51
+Median words: 5.00
+Maximum characters: 491
+Maximum words: 95
+
+AFAAN OROMO STATISTICS
+--------------------------------------------------
+Average characters: 57.55
+Median characters: 42.00
+Average words: 7.82
+Median words: 6.00
+Maximum characters: 597
+Maximum words: 80
+
+MAXIMUM SENTENCE EXAMPLES
+---------------------------------------------------------------------------
+
+LONGEST AMHARIC SENTENCE
+Dataset row index: 160698
+Characters: 491
+Words: 83
+Amharic: ኅሊናዊ ሐሳባዊነት፡ሐሳባችን እና አዕምሯችን ብቻ በእርግጠኝነት እንዳሉ (ኅልው እንደሆኑ) ሊታዎቅ ይቻላል።ከዚህ ውጭ ያለው ማናቸውም ነገር በእርግጠኝነት መታዎቅ ስለማይችል፣ፋይዳ የለሽ ነው ይላል።የማናቸውም ነገር ኅልውና መሰረት በአዕምሮ ውስጥ መታሰቡ ብቻ ነው።ምጥቃዊ ሐሳባዊነት፡ነገሮች-በራሳቸውን ማዎቅ አንችልም።ይልቁን ለኛ የሚመስሉንን ያክል ነገሮችን እናውቃቸዋለን የሚል ነው።ለምሳሌ አበቦች ለንቦች የተለየ መልክ አላቸው።ይሁንና ሰዎች አበቦችን፣ለሰዎች በሚመስሉት ልክ እንደሚረዱ ማለት ነው።መንፈሳዊ ሐሳባዊነት፡ሌላ ከፍተኛና ግዙፍ አዕምሮ ወይንም መንፈስ ከኛ አዕምሮ ጋር ሲገናኝ የሚፈጥረው ዓለም፣የውኑና ሊታዎቅ የሚችለው ዓለም ነው።ፍጹም ሐሳባዊነት፡የሰው አዕምሮ ዓለምን ለመረዳት እንዲችል ቢያንስ በአንድ አይነት ህኔታ ሐሳብ እና ኑባሬ አንድነት አላቸው የሚል ነው።
+Afaan Oromo translation: Fakkeenyaaf daraaraan beeylada irraa adda fakkaata. Haa ta'u malee namoonni daraaraa akka namatti mul'atanitti hubatu jechuudha. Yaaddoyyummaa hafuuraa: Addunyaa sammuu ykn hafuurri ol'aanaa fi guddaan kan biraa sammuu keenya waliin yeroo walqunnamu uumamu, addunyaa dhugaa beekamuu danda'uudha. yaaddoyyummaa gonkaa: Sammuun namaa yoo xiqqaate gosa yaada fi dhugantaa tokkoon tokkoomee addunyaa kana hubachuu danda'uudha.
+
+LONGEST AFAAN OROMO SENTENCE
+Dataset row index: 160367
+Characters: 597
+Words: 76
+Afaan Oromo: Bifa lakkoofsa, barreeffama, fakkii, sagalee, sursagalee ykn bakka bu'iinsa lakqurxaawaa biroo kamiinuu ta'uu danda'a. Agargoon akkaataa idileetti murtee kennuu, xiinxaluu fi hubannoof hiika kan qabuu fi faayidaa kan qabu akka ta'uuf kan qindaa'ee fi caaseffama.Walumaagalatti, deetaan walitti qabama qubeewwan, jechoota, lakkoofsota, mallattoolee ykn fakkiiwwan (raw) mata duree murtaa'e tokkoon walqabataniidha. Fakkeenya kanaa: shaqata hojjetaa (maqaa - lakkoofsa hojii - ogummaa - suuraa) tartiiba malee, fi bu'aan shaqata kanaa erga adeemsifamee booda kan argamu jecha odeeffannoo jedhamudha.
+Amharic translation: ውሂብ ለተለያዩ ዓላማዎች የተሰበሰበ፣የተከማቸ እና የተተነተነ የእውነታ፣የመተንተን ወይም የመረጃ ስብስብን ያመለክታል።በቁጥር፣በጽሑፍ፣በምስሎች፣በድምጾች፣በድምጾች ወይም በሌላ በማንኛውም የቁጥር ውክልና ሊሆን ይችላል።አጋርጎ በተለምዶ የተደራጀ እና የተዋቀረ ሲሆን ትርጉም ያለው እና ለውሳኔ አሰጣጥ፣ትንተና እና ግንዛቤ ጠቃሚ እንዲሆን ነው።በአጠቃላይ መረጃ የ(ጥሬ) ፊደሎች፣ቃላት፣ቁጥሮች፣ምልክቶች ወይም ከአንድ የተወሰነ ርዕስ ጋር የተያያዙ ምስሎች ስብስብ ነው።ለዚህ ምሳሌ: የሰራተኛ ዘንግ (ስም - የሥራ ቁጥር - ሥራ - ፎቶ) በምንም ዓይነት ቅደም ተከተል, እና የዚህ ዘንግ ውጤት ከሂደቱ በኋላ የሚጠራው ቃል ነው መረጃ.
+
+LENGTH RATIOS
+--------------------------------------------------
+Average character ratio: 1.825
+Average word ratio: 1.267
+
+DOMAIN STATISTICS
+---------------------------------------------------------------------------
+                      domain  sentence_pairs  amharic_avg_chars  oromo_avg_chars  amharic_median_chars  oromo_median_chars  amharic_avg_words  oromo_avg_words  amharic_max_chars  oromo_max_chars  amharic_max_words  oromo_max_words
+                     General          199968              29.06            51.56                  22.0                39.0               5.86             7.10                452              591                 82               79
+                 Agriculture            2393              58.41           100.70                  51.0                89.0              11.66            13.56                491              548                 83               75
+                      Health            3280              51.56            90.67                  38.0                70.0              10.09            11.68                340              584                 64               68
+                   Education            5446              46.48            80.49                  34.0                60.0               9.15            10.47                396              597                 72               76
+                    Religion            6342              62.84           109.30                  58.0               103.0              12.01            14.23                307              456                 55               61
+          Business & Economy            4066              41.21            72.69                  28.0                52.0               8.28             9.67                306              505                 57               63
+Government & Public Services            5419              60.05           104.80                  54.0                96.0              11.51            13.31                483              561                 95               73
+       Culture & Environment            9511              44.57            80.25                  30.0                59.0               8.85            10.49                459              595                 85               80
+
+ANNOTATION REVIEW STATUS
+--------------------------------------------------
+Annotation rows: 236,425
+
+review_status:
+  needs_review: 227,088
+  auto_candidate: 9,337
+
+domain_source:
+  bilingual_keyword_v1: 236,425
+
+Rows without keyword evidence: 0
+
+
+CLASSIFICATION LIMITATION
+--------------------------------------------------
+Domain labels were generated using a bilingual keyword-based heuristic classifier.
+Domain statistics describe the assigned labels; they do not establish semantic classification accuracy.
+
+
+CHARACTER COUNT NOTE
+--------------------------------------------------
+Character counts use Python string length. They include spaces and punctuation and count Unicode code points, which may differ from displayed grapheme counts for some characters.
+
+===========================================================================
+END OF EDA REPORT
+===========================================================================

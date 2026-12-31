@@ -1,0 +1,17 @@
+======================================================================
+BIDIRECTIONAL TRANSFORMER TRAINING SUMMARY
+======================================================================
+
+Training epochs recorded: 37
+First recorded epoch: 1
+Last recorded epoch: 37
+
+Best validation epoch: 30
+Best validation loss: 2.901995
+
+Final recorded training loss: 2.065100
+Final recorded validation loss: 2.926374
+
+The held-out test set is not included in this training report.
+The best epoch is selected using validation loss only.
+This report describes recorded history; it does not independently verify that the final epoch completed.

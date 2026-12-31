@@ -1,0 +1,54 @@
+================================================================================
+AMHARIC-AFAAN OROMO DOMAIN ANALYSIS
+================================================================================
+
+Generated: 2026-12-29 19:26:35
+Total parallel pairs: 236,425
+
+ANNOTATION PROGRESS
+================================================================================
+Total pairs: 236,425
+Classified pairs: 0
+Unclassified pairs: 236,425
+Annotation completion percentage: 0.00%
+
+DATA QUALITY
+================================================================================
+Total parallel pairs: 236,425
+Missing Amharic: 0
+Missing Afaan Oromo: 0
+Empty Amharic: 0
+Empty Afaan Oromo: 0
+Duplicate parallel pairs: 0
+Missing domain: 0
+
+EIGHT-DOMAIN DISTRIBUTION
+================================================================================
+                      domain  sentence_pairs  percentage_of_all_pairs  percentage_of_classified
+                     General               0                      0.0                         0
+                 Agriculture               0                      0.0                         0
+                      Health               0                      0.0                         0
+                   Education               0                      0.0                         0
+                    Religion               0                      0.0                         0
+          Business & Economy               0                      0.0                         0
+Government & Public Services               0                      0.0                         0
+       Culture & Environment               0                      0.0                         0
+
+LANGUAGE STATISTICS
+================================================================================
+Amharic average characters: 32.52
+Afaan Oromo average characters: 57.55
+Amharic average words: 6.51
+Afaan Oromo average words: 7.82
+Amharic maximum characters: 491.00
+Afaan Oromo maximum characters: 597.00
+Amharic maximum words: 95.00
+Afaan Oromo maximum words: 80.00
+
+DOMAIN CHARACTERISTICS
+================================================================================
+Empty DataFrame
+Columns: [domain, sentence_pairs, amharic_avg_characters, oromo_avg_characters, amharic_avg_words, oromo_avg_words]
+Index: []
+
+END OF REPORT
